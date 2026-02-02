@@ -1,0 +1,6 @@
+services:
+  entity_reference_integrity.commands:
+    class: Drupal\entity_reference_integrity\Commands\IntegrityReportCommands
+    arguments: ['@entity_reference_integrity.checker']
+    tags:
+      - { name: drush.command }
