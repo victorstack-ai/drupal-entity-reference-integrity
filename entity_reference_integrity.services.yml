@@ -1,0 +1,11 @@
+services:
+  entity_reference_integrity.checker:
+    class: Drupal\entity_reference_integrity\Service\IntegrityChecker
+    arguments:
+      - '@entity_type.manager'
+      - '@entity_field.manager'
+      - '@logger.channel.entity_reference_integrity'
+
+  logger.channel.entity_reference_integrity:
+    parent: logger.channel_base
+    arguments: ['entity_reference_integrity']

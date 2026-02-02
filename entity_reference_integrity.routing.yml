@@ -1,0 +1,9 @@
+entity_reference_integrity.report:
+  path: '/admin/reports/entity-reference-integrity'
+  defaults:
+    _controller: 'Drupal\\entity_reference_integrity\\Controller\\IntegrityReportController::report'
+    _title: 'Entity reference integrity'
+  requirements:
+    _permission: 'access entity reference integrity report'
+  options:
+    _admin_route: TRUE

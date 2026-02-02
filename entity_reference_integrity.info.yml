@@ -1,0 +1,5 @@
+name: Entity Reference Integrity
+type: module
+description: 'Scans entity reference fields for missing targets and reports broken references.'
+core_version_requirement: '^10'
+package: Custom

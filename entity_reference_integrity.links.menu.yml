@@ -1,0 +1,6 @@
+entity_reference_integrity.report:
+  title: 'Entity reference integrity'
+  description: 'Find broken entity references.'
+  route_name: entity_reference_integrity.report
+  parent: system.admin_reports
+  weight: 50
