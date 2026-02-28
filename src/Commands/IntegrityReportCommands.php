@@ -9,7 +9,7 @@ use Drush\Commands\DrushCommands;
 /**
  * Drush commands for entity reference integrity reports.
  */
-final class IntegrityReportCommands extends DrushCommands {
+class IntegrityReportCommands extends DrushCommands {
 
   /**
    * Construct the command class.
